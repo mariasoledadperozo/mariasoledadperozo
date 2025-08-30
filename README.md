@@ -1,5 +1,5 @@
 
-# [👋]Hey! I'm Maria 
+# [👋] Hey! I'm Maria 
 
 I'm a last year Computer Science student & UI/UX designer in Spain. 
 
